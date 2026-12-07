@@ -2,6 +2,7 @@
   "name": "manifesto",
   "version": "0.7.1",
   "private": true,
+  "license": "MIT",
   "description": "Drop an SVG and get every icon asset a website needs.",
   "type": "module",
   "scripts": {
