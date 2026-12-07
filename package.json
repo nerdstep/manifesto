@@ -3,6 +3,7 @@
   "version": "0.7.1",
   "private": true,
   "description": "Drop an SVG and get every icon asset a website needs.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "app": "bun run icons && bun run css && electrobun build && bun run check:bundle",

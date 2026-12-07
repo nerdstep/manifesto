@@ -143,3 +143,7 @@ Defaults are inferred from rendered pixels rather than SVG markup. This works wi
 Manifesto is feature-complete through the packaged build. Windows is the only tested
 platform. Electrobun supports macOS and Linux, but this project has not been tested on
 either one. The DPI integration is disabled outside Windows.
+
+## License
+
+[MIT](LICENSE)
